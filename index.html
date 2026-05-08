@@ -170,7 +170,6 @@
         .codes-section-title { font-size: 0.72rem; font-weight: 700; color: #22c55e; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px; margin-top: 28px; display: flex; align-items: center; gap: 8px; }
         .codes-section-title:first-child { margin-top: 0; }
         
-        /* ===== UPDATED CODES TABLE - 7 COLUMNS WITH SOUND ===== */
         .codes-table { background: #111; border: 1px solid #1e1e1e; border-radius: 14px; overflow: hidden; }
         .codes-table-header-ext { display: grid; grid-template-columns: 60px 1.2fr 1fr 1.4fr 1.4fr auto auto; gap: 8px; padding: 12px 16px; background: #0d0d0d; border-bottom: 1px solid #1a1a1a; font-size: 0.65rem; color: #444; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; align-items: center; }
         .codes-row-ext { display: grid; grid-template-columns: 60px 1.2fr 1fr 1.4fr 1.4fr auto auto; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #0f0f0f; align-items: center; transition: background 0.2s; }
@@ -179,17 +178,14 @@
         .codes-row-name { font-size: 0.78rem; font-weight: 700; color: #ccc; }
         .codes-row-cat { font-size: 0.65rem; color: #444; margin-top: 2px; }
 
-        /* Sound input styling */
         .sound-input { width: 100%; background: #0a0a0a; border: 1px solid #222; border-radius: 6px; padding: 5px 8px; color: #fbbf24; font-family: 'Courier New', monospace; font-size: 0.72rem; font-weight: 700; text-align: left; outline: none; transition: border-color 0.2s; direction: ltr; }
         .sound-input:focus { border-color: #fbbf24; }
         .sound-input::placeholder { color: #333; font-style: italic; }
 
-        /* Sound test button */
         .test-sound-btn { padding: 4px 9px; background: rgba(251,191,36,0.10); color: #fbbf24; border: 1px solid rgba(251,191,36,0.25); border-radius: 6px; font-family: 'Cairo', sans-serif; font-size: 0.65rem; font-weight: 700; cursor: pointer; transition: all 0.2s; white-space: nowrap; display: flex; align-items: center; gap: 4px; }
         .test-sound-btn:hover { background: rgba(251,191,36,0.22); }
         .test-sound-btn.playing { background: rgba(251,191,36,0.3); border-color: #fbbf24; }
 
-        /* sound column header label */
         .sound-col-label { display: flex; align-items: center; gap: 5px; color: #fbbf24; }
 
         .code-input { width: 100%; background: #0a0a0a; border: 1px solid #222; border-radius: 6px; padding: 5px 8px; color: #22c55e; font-family: 'Courier New', monospace; font-size: 0.75rem; font-weight: 700; text-align: left; outline: none; transition: border-color 0.2s; direction: ltr; }
@@ -341,16 +337,8 @@
         .toast i { color:#22c55e; }
         .toast.error i { color:#ef4444; }
 
-        /* ===== TICKER ===== */
-        .ticker-wrap { background:#0d0d0d; border-bottom:1px solid #1a1a1a; padding:8px 0; overflow:hidden; white-space:nowrap; margin-top:47px; }
-        .ticker-track { display:inline-block; animation:ticker 35s linear infinite; }
-        .ticker-track span { display:inline-block; padding:0 40px; font-size:0.72rem; color:#aaa; }
-        .ticker-track span i { color:#ffb400; margin-left:6px; }
-        .ticker-track span.highlight { color:#00e5ff; }
-        @keyframes ticker { from { transform:translateX(0); } to { transform:translateX(-50%); } }
-
         /* ===== HEADER ===== */
-        .header { text-align:center; padding:36px 20px 20px; position: relative; z-index: 1; }
+        .header { text-align:center; padding:36px 20px 20px; position: relative; z-index: 1; margin-top: 47px; }
         .logo-circle { width:100px; height:100px; border-radius:50%; border:2px solid #1e3a4a; background: radial-gradient(circle at 40% 40%, #0d1f2d, #050d14); display:flex; align-items:center; justify-content:center; margin:0 auto 18px; box-shadow:0 0 40px rgba(0,229,255,0.12), 0 0 80px rgba(0,100,150,0.08); overflow: hidden; }
         .logo-circle img { width:100%; height:100%; object-fit:cover; border-radius:50%; }
         .logo-fallback { font-size: 2.5rem; font-weight: 900; color: #00e5ff; }
@@ -604,7 +592,6 @@
         </div>
 
         <div id="codesPanelContent" class="codes-panel-content">
-            <!-- Add new product -->
             <div class="codes-section-title"><i class="fa fa-plus-circle"></i> إضافة منتج جديد</div>
             <div class="add-product-box">
                 <h4><i class="fa fa-plus"></i> منتج جديد مع كوده وصوته</h4>
@@ -638,7 +625,6 @@
                         <label>الكود</label>
                         <input type="text" id="newProductCode" placeholder="/car vehicle_name" style="direction:ltr; font-family:monospace;">
                     </div>
-                    <!-- NEW: Sound URL field in add form -->
                     <div class="add-field full">
                         <label><i class="fa fa-volume-up" style="color:#fbbf24;margin-left:4px;"></i> رابط الصوت (اختياري - mp3/ogg)</label>
                         <input type="text" id="newProductSound" placeholder="https://example.com/sound.mp3" style="direction:ltr; font-family:monospace; border-color: rgba(251,191,36,0.3); color:#fbbf24;">
@@ -651,9 +637,7 @@
                 <button class="add-product-btn" onclick="addNewProduct()"><i class="fa fa-plus-circle"></i> إضافة المنتج</button>
             </div>
 
-            <!-- Existing codes table -->
             <div class="codes-section-title"><i class="fa fa-edit"></i> تعديل كودات وأصوات المنتجات الحالية</div>
-            <!-- Legend for sound column -->
             <div style="display:flex;align-items:center;gap:18px;margin-bottom:12px;font-size:0.7rem;color:#555;flex-wrap:wrap;">
                 <span style="display:flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;background:#22c55e;border-radius:50%;display:inline-block;"></span> الكود</span>
                 <span style="display:flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;background:#fbbf24;border-radius:50%;display:inline-block;"></span> رابط الصوت — اضغط <i class="fa fa-play" style="color:#fbbf24;"></i> للاختبار</span>
@@ -834,22 +818,6 @@
     </div>
 </div>
 
-<!-- Ticker -->
-<div class="ticker-wrap">
-    <div class="ticker-track">
-        <span><i class="fa fa-bell"></i> مرحباً بكم في Target Detroit</span>
-        <span class="highlight"><i class="fa fa-lock"></i> انضم إلينا لفترة محدودة</span>
-        <span><i class="fa fa-headset"></i> دعم فني متواجد 24/7</span>
-        <span><i class="fab fa-discord" style="color:#7289da"></i> discord.gg/hSWRsJvY</span>
-        <span><i class="fa fa-crown" style="color:#ffb400"></i> عروض حصرية لفترة محدودة</span>
-        <span><i class="fa fa-bell"></i> مرحباً بكم في Target Detroit</span>
-        <span class="highlight"><i class="fa fa-lock"></i> انضم إلينا لفترة محدودة</span>
-        <span><i class="fa fa-headset"></i> دعم فني متواجد 24/7</span>
-        <span><i class="fab fa-discord" style="color:#7289da"></i> discord.gg/hSWRsJvY</span>
-        <span><i class="fa fa-crown" style="color:#ffb400"></i> عروض حصرية لفترة محدودة</span>
-    </div>
-</div>
-
 <!-- Header -->
 <header class="header">
     <div class="logo-circle">
@@ -965,11 +933,10 @@
 </div>
 
 <script>
-// ===== STORAGE KEYS =====
 const DB_KEY = 'td_users_v2';
 const SESSION_KEY = 'td_session_v2';
 const CODES_KEY = 'td_product_codes';
-const SOUNDS_KEY = 'td_product_sounds'; // NEW
+const SOUNDS_KEY = 'td_product_sounds';
 const DYNAMIC_PRODUCTS_KEY = 'td_dynamic_products';
 const ACTIVITY_LOG_KEY = 'td_activity_log';
 const SECRET_IDENT_KEY = 'td_secret_ident';
@@ -980,24 +947,20 @@ const CODES_PASS = 'Target Detroit2025';
 let adminLoggedIn = false;
 let codesLoggedIn = false;
 
-// ===== USER DATABASE =====
 function getUsers() { try { return JSON.parse(localStorage.getItem(DB_KEY)) || {}; } catch { return {}; } }
 function saveUsers(u) { localStorage.setItem(DB_KEY, JSON.stringify(u)); }
 function getSession() { try { return JSON.parse(localStorage.getItem(SESSION_KEY)) || null; } catch { return null; } }
 function saveSession(u) { localStorage.setItem(SESSION_KEY, JSON.stringify(u)); }
 function clearSession() { localStorage.removeItem(SESSION_KEY); }
 
-// ===== CODES & SOUNDS DATABASE =====
 function getCodes() { try { return JSON.parse(localStorage.getItem(CODES_KEY)) || {}; } catch { return {}; } }
 function saveCodes(c) { localStorage.setItem(CODES_KEY, JSON.stringify(c)); }
 function getSounds() { try { return JSON.parse(localStorage.getItem(SOUNDS_KEY)) || {}; } catch { return {}; } }
 function saveSounds(s) { localStorage.setItem(SOUNDS_KEY, JSON.stringify(s)); }
 
-// ===== DYNAMIC PRODUCTS =====
 function getDynamicProducts() { try { return JSON.parse(localStorage.getItem(DYNAMIC_PRODUCTS_KEY)) || []; } catch { return []; } }
 function saveDynamicProducts(p) { localStorage.setItem(DYNAMIC_PRODUCTS_KEY, JSON.stringify(p)); }
 
-// ===== AVATAR =====
 function makeAvatar(name, size = 80) {
     const canvas = document.createElement('canvas');
     canvas.width = size; canvas.height = size;
@@ -1027,12 +990,11 @@ function clearAuthUI() {
     document.getElementById('profileDropdown').classList.remove('open');
 }
 
-// ===== INIT =====
 window.addEventListener('DOMContentLoaded', () => {
     const session = getSession();
     if (session) applySession(session);
     applySavedCodesToProducts();
-    applySavedSoundsToProducts(); // NEW
+    applySavedSoundsToProducts();
     loadDynamicProducts();
     initCartButtons();
     initSoundButtons();
@@ -1040,7 +1002,6 @@ window.addEventListener('DOMContentLoaded', () => {
     rebindNav();
 });
 
-// ===== APPLY SAVED CODES =====
 function applySavedCodesToProducts() {
     const codes = getCodes();
     document.querySelectorAll('.product-item').forEach(item => {
@@ -1049,7 +1010,6 @@ function applySavedCodesToProducts() {
     });
 }
 
-// ===== APPLY SAVED SOUNDS (NEW) =====
 function applySavedSoundsToProducts() {
     const sounds = getSounds();
     document.querySelectorAll('.product-item').forEach(item => {
@@ -1058,7 +1018,6 @@ function applySavedSoundsToProducts() {
     });
 }
 
-// ===== AUTH =====
 function openAuth(tab) {
     document.getElementById('authModal').classList.add('open');
     switchTab(tab || 'login');
@@ -1149,11 +1108,9 @@ document.addEventListener('click', function(e) {
 document.getElementById('loginPassword').addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
 document.getElementById('regPasswordConfirm').addEventListener('keydown', e => { if (e.key === 'Enter') doRegister(); });
 
-// ===== CONTACT =====
 function openContact() { document.getElementById('contactPage').classList.add('open'); }
 function closeContact() { document.getElementById('contactPage').classList.remove('open'); }
 
-// ===== CODES MANAGER =====
 function openCodesPage() {
     document.getElementById('codesPage').classList.add('open');
     if (!codesLoggedIn) {
@@ -1180,12 +1137,10 @@ function checkCodesPass() {
 }
 document.getElementById('codesPassInput').addEventListener('keydown', e => { if (e.key === 'Enter') checkCodesPass(); });
 
-// ===== BUILD CODES TABLE (UPDATED WITH SOUND COLUMN) =====
 function buildCodesTable() {
     const table = document.getElementById('codesTable');
     const catNames = {special:'خاصة', store:'متجر', realestate:'عقار', gangs:'عصابة', restaurants:'مطعم', showrooms:'معرض', workshops:'ورشة', plates:'لوحات'};
     table.querySelectorAll('.codes-row-ext').forEach(r => r.remove());
-    
     const items = document.querySelectorAll('.product-item');
     items.forEach((item, idx) => {
         const name = item.getAttribute('data-name');
@@ -1194,7 +1149,6 @@ function buildCodesTable() {
         const cat = item.getAttribute('data-category');
         const isDynamic = item.getAttribute('data-dynamic') === 'true';
         const imgSrc = item.querySelector('.card-image') ? item.querySelector('.card-image').src : '';
-        
         const row = document.createElement('div');
         row.className = 'codes-row-ext';
         row.innerHTML = `
@@ -1221,46 +1175,29 @@ function buildCodesTable() {
     });
 }
 
-// ===== TEST SOUND IN ROW (NEW) =====
 let _testAudio = null;
 let _testBtn = null;
 function testSoundInRow(idx, btn) {
     const soundInput = document.querySelector(`.sound-input[data-sound-idx="${idx}"]`);
     const url = soundInput ? soundInput.value.trim() : '';
-    
-    // Stop current if same button
     if (_testAudio && _testBtn === btn) {
-        _testAudio.pause();
-        _testAudio = null;
-        btn.classList.remove('playing');
-        btn.innerHTML = '<i class="fa fa-play"></i>';
-        _testBtn = null;
-        return;
+        _testAudio.pause(); _testAudio = null;
+        btn.classList.remove('playing'); btn.innerHTML = '<i class="fa fa-play"></i>';
+        _testBtn = null; return;
     }
-    // Stop previous
     if (_testAudio) {
         _testAudio.pause();
         if (_testBtn) { _testBtn.classList.remove('playing'); _testBtn.innerHTML = '<i class="fa fa-play"></i>'; }
     }
     if (!url) { showToast('⚠️ أدخل رابط صوت أولاً', true); return; }
-    
     const audio = new Audio(url);
     audio.play().then(() => {
-        _testAudio = audio;
-        _testBtn = btn;
-        btn.classList.add('playing');
-        btn.innerHTML = '<i class="fa fa-stop"></i>';
-        audio.onended = () => {
-            btn.classList.remove('playing');
-            btn.innerHTML = '<i class="fa fa-play"></i>';
-            _testAudio = null; _testBtn = null;
-        };
-    }).catch(() => {
-        showToast('❌ تعذّر تشغيل الصوت - تأكد من الرابط', true);
-    });
+        _testAudio = audio; _testBtn = btn;
+        btn.classList.add('playing'); btn.innerHTML = '<i class="fa fa-stop"></i>';
+        audio.onended = () => { btn.classList.remove('playing'); btn.innerHTML = '<i class="fa fa-play"></i>'; _testAudio = null; _testBtn = null; };
+    }).catch(() => { showToast('❌ تعذّر تشغيل الصوت - تأكد من الرابط', true); });
 }
 
-// ===== DELETE PRODUCT =====
 function deleteProduct(idx, btn) {
     const items = document.querySelectorAll('.product-item');
     const item = items[idx];
@@ -1276,129 +1213,98 @@ function deleteProduct(idx, btn) {
     showToast('تم حذف المنتج: ' + name);
 }
 
-// ===== SAVE SINGLE CODE (UPDATED WITH SOUND) =====
 function saveSingleCode(idx, btn) {
     const items = document.querySelectorAll('.product-item');
     const item = items[idx];
     const codeInput = document.querySelector(`.code-input[data-idx="${idx}"]`);
     const nameInput = document.querySelector(`.name-input[data-name-idx="${idx}"]`);
-    const soundInput = document.querySelector(`.sound-input[data-sound-idx="${idx}"]`); // NEW
-    
+    const soundInput = document.querySelector(`.sound-input[data-sound-idx="${idx}"]`);
     const newCode = codeInput ? codeInput.value.trim() : '';
     const newName = nameInput ? nameInput.value.trim() : '';
-    const newSound = soundInput ? soundInput.value.trim() : ''; // NEW
-    
+    const newSound = soundInput ? soundInput.value.trim() : '';
     const oldName = item.getAttribute('data-name');
     const codes = getCodes();
-    const sounds = getSounds(); // NEW
-
-    // Update sound on the product card
-    item.setAttribute('data-sound', newSound); // NEW
-    
-    // Update code
+    const sounds = getSounds();
+    item.setAttribute('data-sound', newSound);
     if (newCode) item.setAttribute('data-code', newCode);
-
-    // Update name if changed
     if (newName && newName !== oldName) {
         item.setAttribute('data-name', newName);
         const carName = item.querySelector('.car-name');
         if (carName) carName.textContent = newName;
-        delete codes[oldName];
-        delete sounds[oldName]; // NEW
+        delete codes[oldName]; delete sounds[oldName];
         const products = getDynamicProducts();
         const prod = products.find(p => p.name === oldName);
         if (prod) { prod.name = newName; prod.sound = newSound; saveDynamicProducts(products); }
     } else {
-        // Update sound in dynamic products
         const products = getDynamicProducts();
-        const prod = products.find(p => p.name === (newName || oldName));
-        if (prod) { prod.sound = newSound; saveDynamicProducts(products); }
+        const prod = products.find(p => p.name === oldName);
+        if (prod) { prod.sound = newSound; }
     }
-
     const finalName = (newName && newName !== oldName) ? newName : oldName;
     if (newCode) codes[finalName] = newCode;
-    sounds[finalName] = newSound; // NEW
-    saveCodes(codes);
-    saveSounds(sounds); // NEW
-
+    sounds[finalName] = newSound;
+    saveCodes(codes); saveSounds(sounds);
     btn.innerHTML = '<i class="fa fa-check"></i> ✓';
     setTimeout(() => { btn.innerHTML = '<i class="fa fa-check"></i> حفظ'; buildCodesTable(); }, 1500);
     showToast('تم حفظ: ' + finalName);
 }
 
-// ===== SAVE ALL (UPDATED WITH SOUND) =====
 function saveAllCodes() {
     const items = document.querySelectorAll('.product-item');
     const codes = getCodes();
-    const sounds = getSounds(); // NEW
+    const sounds = getSounds();
     const products = getDynamicProducts();
-    
     items.forEach((item, idx) => {
         const codeInput = document.querySelector(`.code-input[data-idx="${idx}"]`);
         const nameInput = document.querySelector(`.name-input[data-name-idx="${idx}"]`);
-        const soundInput = document.querySelector(`.sound-input[data-sound-idx="${idx}"]`); // NEW
-        
+        const soundInput = document.querySelector(`.sound-input[data-sound-idx="${idx}"]`);
         const oldName = item.getAttribute('data-name');
         const newName = nameInput ? nameInput.value.trim() : '';
         const newCode = codeInput ? codeInput.value.trim() : '';
-        const newSound = soundInput ? soundInput.value.trim() : ''; // NEW
-
-        // Update sound always
-        item.setAttribute('data-sound', newSound); // NEW
-
+        const newSound = soundInput ? soundInput.value.trim() : '';
+        item.setAttribute('data-sound', newSound);
         if (newName && newName !== oldName) {
             item.setAttribute('data-name', newName);
             const carName = item.querySelector('.car-name');
             if (carName) carName.textContent = newName;
-            delete codes[oldName];
-            delete sounds[oldName]; // NEW
+            delete codes[oldName]; delete sounds[oldName];
             const prod = products.find(p => p.name === oldName);
             if (prod) { prod.name = newName; prod.sound = newSound; }
         } else {
             const prod = products.find(p => p.name === oldName);
-            if (prod) prod.sound = newSound; // NEW
+            if (prod) prod.sound = newSound;
         }
-        
         const finalName = (newName && newName !== oldName) ? newName : oldName;
         if (newCode) { item.setAttribute('data-code', newCode); codes[finalName] = newCode; }
-        sounds[finalName] = newSound; // NEW
+        sounds[finalName] = newSound;
     });
-    
-    saveDynamicProducts(products);
-    saveCodes(codes);
-    saveSounds(sounds); // NEW
+    saveDynamicProducts(products); saveCodes(codes); saveSounds(sounds);
     buildCodesTable();
     showToast('تم حفظ جميع الكودات والأصوات والأسماء ✓');
 }
 
-// ===== ADD NEW PRODUCT (UPDATED WITH SOUND) =====
 function addNewProduct() {
     const name = document.getElementById('newProductName').value.trim();
     const cat = document.getElementById('newProductCategory').value;
     const price = parseInt(document.getElementById('newProductPrice').value) || 0;
     const image = document.getElementById('newProductImage').value.trim();
     const code = document.getElementById('newProductCode').value.trim();
-    const sound = document.getElementById('newProductSound').value.trim(); // NEW
+    const sound = document.getElementById('newProductSound').value.trim();
     const desc = document.getElementById('newProductDesc').value.trim();
-    
     if (!name || !code) { showToast('⚠️ أدخل اسم المنتج والكود', true); return; }
-    
-    const product = { name, cat, price, image, code, sound, desc }; // sound added
+    const product = { name, cat, price, image, code, sound, desc };
     const products = getDynamicProducts();
     products.push(product);
     saveDynamicProducts(products);
     createProductCard(product);
-    
     const codes = getCodes(); codes[name] = code; saveCodes(codes);
-    const sounds = getSounds(); sounds[name] = sound; saveSounds(sounds); // NEW
-    
+    const sounds = getSounds(); sounds[name] = sound; saveSounds(sounds);
     document.getElementById('newProductName').value = '';
     document.getElementById('newProductPrice').value = '';
     document.getElementById('newProductImage').value = '';
     document.getElementById('newProductCode').value = '';
-    document.getElementById('newProductSound').value = ''; // NEW
+    document.getElementById('newProductSound').value = '';
     document.getElementById('newProductDesc').value = '';
-    
     buildCodesTable();
     showToast('تم إضافة المنتج: ' + name + ' ✓');
 }
@@ -1409,7 +1315,6 @@ function createProductCard(product) {
     const catIcons = {special:'fa-crown', store:'fa-car', realestate:'fa-building', gangs:'fa-skull', restaurants:'fa-utensils', showrooms:'fa-store', workshops:'fa-tools', plates:'fa-id-card'};
     const defaultImg = 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000';
     const imgSrc = product.image || defaultImg;
-    
     const div = document.createElement('div');
     div.className = 'card-bg product-item';
     div.setAttribute('data-category', product.cat);
@@ -1417,9 +1322,8 @@ function createProductCard(product) {
     div.setAttribute('data-price', product.price);
     div.setAttribute('data-original-price', product.price);
     div.setAttribute('data-code', product.code);
-    div.setAttribute('data-sound', product.sound || ''); // sound attribute
+    div.setAttribute('data-sound', product.sound || '');
     div.setAttribute('data-dynamic', 'true');
-    
     div.innerHTML = `
         <div class="card-img-wrap">
             <img src="${imgSrc}" class="card-image" alt="${product.name}" onerror="this.src='${defaultImg}'">
@@ -1444,10 +1348,8 @@ function createProductCard(product) {
             <p class="description">${product.desc || 'منتج مضاف من الإدارة.'}</p>
         </div>
     `;
-    
     const grid = document.getElementById('productsGrid');
     grid.insertBefore(div, document.getElementById('emptyState'));
-    
     div.querySelector('.btn-cart-add').addEventListener('click', function() {
         const name = div.getAttribute('data-name');
         const price = parseInt(div.getAttribute('data-price'));
@@ -1461,7 +1363,6 @@ function createProductCard(product) {
     div.querySelector('.btn-code').addEventListener('click', function() {
         currentCode = div.getAttribute('data-code') || '/item unknown'; openCodeModal();
     });
-    // Sound button uses main sound handler
     div.querySelector('.btn-sound').addEventListener('click', function() {
         handleSoundBtn(this, div);
     });
@@ -1474,7 +1375,6 @@ function loadDynamicProducts() {
     if (products.length > 0) rebindNav();
 }
 
-// ===== ADMIN =====
 function openAdmin() {
     document.getElementById('adminPage').classList.add('open');
     if (!adminLoggedIn) {
@@ -1502,7 +1402,6 @@ function checkAdminPass() {
 }
 document.getElementById('adminPassInput').addEventListener('keydown', e => { if (e.key === 'Enter') checkAdminPass(); });
 
-// ===== OFFER TIMER =====
 let offerTimerInterval = null, offerEndTime = null;
 function startOfferTimer() {
     const h = parseInt(document.getElementById('timerHours').value) || 0;
@@ -1542,7 +1441,6 @@ function clearOfferTimer() {
     showToast('تم إلغاء العرض');
 }
 
-// ===== PRICE TABLE =====
 function buildPriceTable() {
     const table = document.getElementById('priceTable');
     table.querySelectorAll('.price-row').forEach(r => r.remove());
@@ -1588,7 +1486,6 @@ function updateItemPrice(item, newPrice) {
     if (discBadge) discBadge.remove();
 }
 
-// ===== ACTIVITY LOG =====
 function getActivityLog() { try { return JSON.parse(localStorage.getItem(ACTIVITY_LOG_KEY)) || []; } catch { return []; } }
 function saveActivityLog(log) { localStorage.setItem(ACTIVITY_LOG_KEY, JSON.stringify(log)); }
 function getSecretIdent() { try { return localStorage.getItem(SECRET_IDENT_KEY) || ''; } catch { return ''; } }
@@ -1649,7 +1546,6 @@ function deleteUser(key) {
     buildUsersList(); showToast('تم حذف المستخدم: ' + uname);
 }
 
-// ===== DISCOUNT =====
 function applyDiscount() {
     const pct = parseInt(document.getElementById('discountPercent').value) || 0;
     const cat = document.getElementById('discountCategory').value;
@@ -1688,7 +1584,6 @@ function clearDiscount() {
     buildPriceTable(); showToast('تم إلغاء الخصم');
 }
 
-// ===== NAV / SEARCH =====
 let currentCategory = 'special';
 function rebindNav() {
     const navButtons = document.querySelectorAll('.category-btn');
@@ -1720,7 +1615,6 @@ document.getElementById('searchInput').addEventListener('input', function() {
     checkEmpty();
 });
 
-// ===== CART =====
 let cart = [];
 function openCart() { document.getElementById('cartOverlay').classList.add('open'); }
 function closeCart() { document.getElementById('cartOverlay').classList.remove('open'); }
@@ -1796,7 +1690,6 @@ function goToOrders() {
 }
 function closeOrders() { document.getElementById('ordersPage').classList.remove('open'); }
 
-// ===== TOAST =====
 function showToast(msg, isError = false) {
     const t = document.getElementById('toast');
     document.getElementById('toastMsg').textContent = msg;
@@ -1805,7 +1698,6 @@ function showToast(msg, isError = false) {
     t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2500);
 }
 
-// ===== SOUND (UPDATED TO USE data-sound ATTRIBUTE) =====
 let currentAudio = null, currentSoundBtn = null, currentOverlay = null;
 
 function handleSoundBtn(btn, card) {
@@ -1845,7 +1737,6 @@ function initSoundButtons() {
     });
 }
 
-// ===== CODE MODAL =====
 let currentCode = '';
 function initAllCodeButtons() {
     document.querySelectorAll('.btn-code').forEach(btn => {
@@ -1873,7 +1764,6 @@ function copyCode() {
 }
 document.getElementById('codeModal').addEventListener('click', function(e) { if (e.target === this) closeCodeModal(); });
 
-// ===== IMAGE URL POPUP =====
 let currentImgIdx = -1;
 function openImgPopup(idx) {
     currentImgIdx = idx;
